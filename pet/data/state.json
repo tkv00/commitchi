@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "owner": "tkv00",
   "adoptedOn": "2026-10-07",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "generation": 2,
   "status": "alive",
   "mood": "critical",
@@ -21,7 +21,7 @@
   "totalFoodEarned": 231,
   "totalFoodEaten": 112,
   "commitRemainder": 0,
-  "idleDays": 2,
+  "idleDays": 3,
   "streak": 0,
   "bestStreak": 14,
   "totalCommits": 462,
@@ -249,6 +249,10 @@
     {
       "date": "2026-12-01",
       "commits": 0
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 0
     }
   ],
   "history": [
@@ -259,7 +263,7 @@
       "characterId": "spark"
     }
   ],
-  "health": 32,
+  "health": 1,
   "latestCommitDate": "2026-11-28",
-  "daysAlive": 8
+  "daysAlive": 9
 }
