@@ -3,28 +3,28 @@
   "owner": "tkv00",
   "adoptedOn": "2026-10-07",
   "asOf": "2026-12-04",
-  "generation": 2,
-  "status": "dead",
-  "mood": "dead",
+  "generation": 3,
+  "status": "alive",
+  "mood": "happy",
   "character": {
-    "id": "mogu",
-    "name": "모구",
-    "species": "mushroom",
-    "sprite": "assets/sprites/mogu.png",
-    "accent": "#ff9f68",
-    "description": "말랑한 버섯 모자를 쓴 숲속 친구"
+    "id": "pudding",
+    "name": "푸딩",
+    "species": "droplet-blob",
+    "sprite": "assets/sprites/pudding.png",
+    "accent": "#ffd36e",
+    "description": "흔들흔들 움직이는 물방울 젤리"
   },
-  "level": 1,
-  "xp": 10,
-  "nextLevelXp": 20,
+  "level": 2,
+  "xp": 20,
+  "nextLevelXp": 60,
   "food": 0,
-  "totalFoodEarned": 231,
-  "totalFoodEaten": 112,
-  "commitRemainder": 0,
-  "idleDays": 4,
-  "streak": 0,
+  "totalFoodEarned": 233,
+  "totalFoodEaten": 114,
+  "commitRemainder": 1,
+  "idleDays": 0,
+  "streak": 1,
   "bestStreak": 14,
-  "totalCommits": 462,
+  "totalCommits": 467,
   "days": [
     {
       "date": "2026-10-07",
@@ -260,7 +260,7 @@
     },
     {
       "date": "2026-12-04",
-      "commits": 0
+      "commits": 5
     }
   ],
   "history": [
@@ -277,7 +277,7 @@
       "characterId": "mogu"
     }
   ],
-  "health": 0,
-  "latestCommitDate": "2026-11-28",
-  "daysAlive": 9
+  "health": 100,
+  "latestCommitDate": "2026-12-04",
+  "daysAlive": 1
 }
