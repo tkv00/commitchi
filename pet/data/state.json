@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "owner": "tkv00",
   "adoptedOn": "2026-10-07",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "generation": 3,
   "status": "alive",
   "mood": "critical",
@@ -21,7 +21,7 @@
   "totalFoodEarned": 234,
   "totalFoodEaten": 115,
   "commitRemainder": 0,
-  "idleDays": 2,
+  "idleDays": 3,
   "streak": 0,
   "bestStreak": 14,
   "totalCommits": 468,
@@ -281,6 +281,10 @@
     {
       "date": "2026-12-09",
       "commits": 0
+    },
+    {
+      "date": "2026-12-10",
+      "commits": 0
     }
   ],
   "history": [
@@ -297,7 +301,7 @@
       "characterId": "mogu"
     }
   ],
-  "health": 32,
+  "health": 1,
   "latestCommitDate": "2026-12-06",
-  "daysAlive": 6
+  "daysAlive": 7
 }
