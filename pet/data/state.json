@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "owner": "tkv00",
   "adoptedOn": "2026-10-07",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "generation": 3,
-  "status": "alive",
-  "mood": "critical",
+  "status": "dead",
+  "mood": "dead",
   "character": {
     "id": "pudding",
     "name": "푸딩",
@@ -21,7 +21,7 @@
   "totalFoodEarned": 234,
   "totalFoodEaten": 115,
   "commitRemainder": 0,
-  "idleDays": 3,
+  "idleDays": 4,
   "streak": 0,
   "bestStreak": 14,
   "totalCommits": 468,
@@ -285,6 +285,10 @@
     {
       "date": "2026-12-10",
       "commits": 0
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 0
     }
   ],
   "history": [
@@ -299,9 +303,15 @@
       "status": "dead",
       "deathDate": "2026-12-02",
       "characterId": "mogu"
+    },
+    {
+      "generation": 3,
+      "status": "dead",
+      "deathDate": "2026-12-10",
+      "characterId": "pudding"
     }
   ],
-  "health": 1,
+  "health": 0,
   "latestCommitDate": "2026-12-06",
   "daysAlive": 7
 }
